@@ -1,0 +1,21 @@
+[project]
+name = "jellyfin-mcp-server"
+version = "0.1.0"
+description = "MCP server exposing a Jellyfin library to AI clients (stdio + HTTP)"
+readme = "README.md"
+authors = [
+    { name = "Guillaume Pommier", email = "guillaume.pommier@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "mcp>=2.3.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+jellyfin-mcp-server = "jellyfin_mcp_server.server:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
