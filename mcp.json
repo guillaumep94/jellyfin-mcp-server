@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "jellyfin": {
+      "command": "/home/guillaume/.local/bin/uv",
+      "args": [
+        "run",
+        "--project", "/home/guillaume/Projects/mcp-servers/jellyfin-mcp-server",
+        "python",
+        "/home/guillaume/Projects/mcp-servers/jellyfin-mcp-server/src/jellyfin_mcp_server/server.py"
+      ]
+    }
+  }
+}
