@@ -1,5 +1,7 @@
 # jellyfin-mcp-server
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/guillaumep94-jellyfin-mcp-server-6tkpn3?v=6140aa40917c6ce4e0a88fdbee96ce06)](https://m8ven.ai/mcp/guillaumep94-jellyfin-mcp-server-6tkpn3?s=readme)
+
 MCP server that exposes your Jellyfin library to AI clients (Unsloth Studio, Qwen Code, ...) through 4 tools:
 
 | Tool | Purpose |
