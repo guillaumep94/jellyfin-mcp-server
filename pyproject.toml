@@ -3,6 +3,8 @@ name = "jellyfin-mcp-server"
 version = "0.1.0"
 description = "MCP server exposing a Jellyfin library to AI clients (stdio + HTTP)"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
     { name = "Guillaume Pommier", email = "guillaume.pommier@gmail.com" }
 ]
